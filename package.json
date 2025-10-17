@@ -14,7 +14,7 @@
   "dependencies": {
     "@inertiajs/react": "2.2.8",
     "express": "5.1.0",
-    "express-inertia": "1.6.8",
+    "express-inertia": "github:alex-j-b/express-inertia#feat/express-adapter",
     "express-session": "1.18.2",
     "react": "19.2.0",
     "react-dom": "19.2.0"
@@ -29,6 +29,7 @@
     "eslint-plugin-react-hooks": "7.0.0",
     "eslint-plugin-react-refresh": "0.4.24",
     "globals": "16.4.0",
+    "nodemon": "3.1.10",
     "vite": "7.1.10"
   }
 }
